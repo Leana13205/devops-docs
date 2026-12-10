@@ -2,4 +2,4 @@
 
 **Версия: 2.**
 
-[Эксплуатация](invalid.md) · [Инциденты](incidents.md)
+[Эксплуатация](runbook.md) · [Инциденты](incidents.md)
