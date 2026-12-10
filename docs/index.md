@@ -1,5 +1,5 @@
 # DevOps Operations Handbook
 
-**Версия: 1.**
+**Версия: 2.**
 
-[Эксплуатация](runbook.md) · [Инциденты](incidents.md)
+[Эксплуатация](missing-runbook.md) · [Инциденты](incidents.md)
